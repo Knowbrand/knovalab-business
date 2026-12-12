@@ -1,0 +1,1 @@
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pending');observer.unobserve(e.target)}}),{threshold:0.06});document.querySelectorAll('.reveal').forEach(e=>{e.classList.add('pending');observer.observe(e)}); }
